@@ -36,3 +36,6 @@ https://machinelearningmastery.com/how-to-implement-the-inception-score-from-scr
 
 <h2>HyTexiLa: Hyperspectral Texture images</h2>
 http://color.univ-lille.fr/datasets/hytexila
+
+<h2>Pix2pix (github)</h2>
+https://github.com/phillipi/pix2pix
