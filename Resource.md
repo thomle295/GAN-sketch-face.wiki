@@ -16,6 +16,9 @@ https://lisa.fan/Resources/SketchGAN/sketchganslides.pdf
 <h2>Removing face masks with JoliGAN</h2>
 https://www.deepdetect.com/blog/15-face-masks-gan/
 
+<h2>Sketch to Color Image Anime (githib)</h2>
+https://github.com/tejasmorkar/sketch-to-color
+
 <h2>Face-Sketch-to-Image-Generation-using-GAN (github)</h2>
 https://github.com/Malikanhar/Face-Sketch-to-Image-Generation-using-GAN
 
