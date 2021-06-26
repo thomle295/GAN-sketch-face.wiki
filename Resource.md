@@ -42,3 +42,6 @@ http://color.univ-lille.fr/datasets/hytexila
 
 <h2>Pix2pix (github)</h2>
 https://github.com/phillipi/pix2pix
+
+<h2>Publications paper</h2>
+https://esslab.jp/~ess/en/publications/
